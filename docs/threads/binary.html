@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binary: counting with only two digits · Wyrd</title>
+<meta name="description" content="Binary writes numbers with only two digits, 0 and 1. It is centuries older than computers, which use it because each tiny part inside them is set one of two ways.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11181a" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../style.css">
+<script src="../wyrd.js" defer></script>
+</head>
+<body class="thread-page">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="weft" d="M2 5L12 9L22 5"/><path d="M2 5L7 19L12 9L17 19L22 5"/><circle cx="2" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle class="knot" cx="12" cy="9" r="2.2"/><circle cx="17" cy="19" r="2"/><circle cx="22" cy="5" r="2"/></svg><span>Wyrd</span></a>
+<nav aria-label="Wyrd"><a href="../index.html#threads">Threads</a><a href="../threads/index.html">The web</a><a href="../about.html">About</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Where you are"><a href="../index.html">Wyrd</a> <span aria-hidden="true">›</span> <a href="../index.html#f-numbers">Numbers and patterns</a></nav>
+<article class="thread">
+<header>
+<p class="meta"><span class="dot f-numbers" aria-hidden="true"></span>Computing <span aria-hidden="true">·</span> 4 min read</p>
+<h1>Binary: counting with only two digits</h1>
+<p class="lede">Binary writes numbers with only two digits, 0 and 1. It is centuries older than computers, which use it because each tiny part inside them is set one of two ways.</p>
+</header>
+<p>Numbers are usually written with ten digits, 0 to 9. Count past 9 and the digits run out, so you write 10: one ten and no ones. Each place is worth ten times the place to its right.</p>
+<p><strong>Binary</strong> works the same way with only two digits, 0 and 1. Count 0, 1, and the digits have run out already. So two is written 10: one two and no ones. Three is 11, and four is 100.</p>
+<h2>Places that double</h2>
+<p>In binary, each place is worth double the place to its right: ones, twos, fours, eights, sixteens, and so on. To read a binary number, add up the places that hold a 1. Gottfried Leibniz gave this example in 1703: 1101 is 13, because 8 + 4 + 1 = 13.</p>
+<p>Each binary digit is called a <strong>bit</strong>, short for binary digit. Big numbers need many places, and each place added doubles how far you can count. Eight bits in a row can make 256 different patterns.</p>
+<h2>Older than computers</h2>
+<p>It is easy to think binary was invented for computers, because computers use it so much. In fact, it is far older.</p>
+<p>In India, in about the 2nd century BCE, the scholar Pingala studied the rhythm of Sanskrit poems. He set out every pattern of short and long syllables in order, and gave each pattern its own number, in a way that works like binary.</p>
+<p>On Mangareva, a small island in French Polynesia, people counted their most valued goods, such as turtles, fish and coconuts, with special words for 10, 20, 40 and 80. Each is double the one before. Researchers think this system was made before 1450 CE.</p>
+<p>In West Africa, Yoruba Ifá divination casts a chain of 8 seeds, each landing open or closed: up to 256 signs, as many as eight bits can make. In China, the scholar Shao Yong (1011–1077) set out the 64 figures of the I Ching, an ancient book. His order is much like counting in binary, though he did not mean it as arithmetic. Each figure has six lines, whole or broken.</p>
+<p>In Europe, Leibniz had worked out binary by 1679, so the I Ching did not give him the idea. Joachim Bouvet, a French priest, knew the I Ching from his years in China. In letters of 1701, Bouvet showed Leibniz that its figures were a separate invention of the same idea.</p>
+<h2>Why computers use two</h2>
+<p>A computer holds billions of bits. Each one is usually kept in a tiny part set to one of two levels of electricity, high or low: 1 or 0. Two states are easy to tell apart, even when a signal is weak or noisy. On disks, bits are kept in other ways: by magnetism, or by how the surface reflects light. Text, numbers, pictures and video are all stored as bits, and between computers they can travel as light, electricity or sound.</p>
+<aside class="try" aria-labelledby="try-h">
+<h2 id="try-h">Try it</h2>
+<p>Guess first: what is the biggest number five coins can show? Write 16, 8, 4, 2 and 1 on five scraps of paper, in a row from left to right, and put a coin on each. A coin with heads up counts the number under it, and a coin with tails up counts nothing. Turn coins over to make 5, then 13, then 22. Write each one down with 1 for heads and 0 for tails: that is the number in binary. Can you make every number from 0 up to your guess, with none missing? How many numbers could six coins show?</p>
+</aside>
+</article>
+<section class="follow" aria-labelledby="follow-h">
+<h2 id="follow-h">Follow a thread</h2>
+<ul class="leads">
+<li><a href="zero.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Zero: the number for nothing</span><span class="why">In binary, every empty place is marked with a 0, the job zero was first made to do.</span></a></li>
+<li><a href="internet.html"><span class="to"><span class="dot f-people" aria-hidden="true"></span>The internet: how a message crosses the world</span><span class="why">Every message on the internet travels as bits, often as light along thin glass threads.</span></a></li>
+<li><a href="algorithms.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Algorithms: step-by-step recipes</span><span class="why">Leibniz set out exact steps for adding and multiplying in binary, and steps like these are called algorithms.</span></a></li>
+</ul>
+<h3>Threads that lead here</h3>
+<ul class="leads">
+<li><a href="cells.html"><span class="to"><span class="dot f-nature" aria-hidden="true"></span>Every living thing is made of cells</span><span class="why">A cell keeps its instructions in a code of four letters, and a computer keeps everything in a code of only two digits, 0 and 1.</span></a></li>
+</ul>
+<details class="mini">
+<summary>Where this thread sits in the web</summary>
+<figure class="map">
+<svg class="web" viewBox="0 0 360 255" role="group" aria-labelledby="mini-t">
+<title id="mini-t">Binary and the threads nearest it</title>
+<defs><g id="mini-8"><circle class="hit" r="22"/><circle class="pin" r="8"/></g></defs>
+<g class="ties" aria-hidden="true"><path class="near" d="M180 127q56 13 112 0M180 127q-12 48 0 96M180 127q-56-13-112 0"/><path class="way" d="M180 127q12-48 0-96"/></g>
+<g class="f-nature">
+<a href="cells.html"><title>Every living thing is made of cells</title><use href="#mini-8" x="68" y="127"/><text x="68" y="149">Cells</text></a>
+</g>
+<g class="f-people">
+<a href="internet.html"><title>The internet: how a message crosses the world</title><use href="#mini-8" x="292" y="127"/><text x="292" y="149">Internet</text></a>
+</g>
+<g class="f-numbers">
+<a href="binary.html" class="mid here" aria-current="page"><title>Binary: counting with only two digits</title><circle class="halo" cx="180" cy="127" r="13"/><use href="#mini-8" x="180" y="127"/><text x="180" y="149">Binary</text></a>
+<a href="zero.html"><title>Zero: the number for nothing</title><use href="#mini-8" x="180" y="31"/><text x="180" y="16.1">Zero</text></a>
+<a href="algorithms.html"><title>Algorithms: step-by-step recipes</title><use href="#mini-8" x="180" y="223"/><text x="180" y="245">Algorithms</text></a>
+</g>
+</svg>
+</figure>
+<p class="way">The shortest way to Water starts at <a href="zero.html">Zero</a>.</p>
+<p class="more"><a href="index.html">See the whole web</a></p>
+</details>
+</section>
+<section class="deeper" aria-labelledby="deeper-h">
+<h2 id="deeper-h">Go deeper, free</h2>
+<ul>
+<li><span class="kind">Try</span> <a href="https://www.csunplugged.org/en/topics/binary-numbers/">Binary numbers</a> <span class="by">CS Unplugged, University of Canterbury</span></li>
+<li><span class="kind">Read</span> <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/">Gottfried Wilhelm von Leibniz</a> <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+</ul>
+</section>
+<section class="sources" aria-labelledby="sources-h">
+<h2 id="sources-h">Sources</h2>
+<p class="made">Written by AI (Claude Opus 5.5) on <time datetime="2026-12-08">8 December 2026</time>, and checked by AI against the sources below. No person has checked it yet.</p>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/Binary_number">Binary number</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Bit">Bit</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Pingala">Pingala</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3910603/">Mangarevan invention of binary steps for easier calculation</a>, <span class="by">Andrea Bender and Sieghard Beller, Proceedings of the National Academy of Sciences (2014)</span></li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/">Gottfried Wilhelm von Leibniz</a>, <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+<li><a href="https://www.csunplugged.org/en/topics/binary-numbers/">Binary numbers</a>, <span class="by">CS Unplugged, University of Canterbury</span></li>
+<li><a href="https://www.csfieldguide.org.nz/en/chapters/data-representation/numbers/">Numbers</a>, <span class="by">Computer Science Field Guide, University of Canterbury</span></li>
+</ol>
+<p class="made">Text from Wikipedia and its sister sites is by their editors, under CC BY-SA 4.0.</p>
+<p class="fix">See a mistake? <a href="../about.html#mistakes">Tell us</a>.</p>
+<p class="credit">“Binary: counting with only two digits”, Wyrd, CC BY-SA 4.0, <a href="https://evanmcdowell31.github.io/wyrd/threads/binary.html">https://evanmcdowell31.github.io/wyrd/threads/binary.html</a></p>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+<p><strong>Wyrd</strong> is a free school with no ads, no tracking and no account. <a href="../about.html#promises">Our promises</a></p>
+<p>Lessons: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Code: <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>. <a href="../about.html#mistakes">See a mistake?</a></p>
+<p><a href="../wyrd-offline.zip" download>Download all of Wyrd</a> as one file (about 660 KB) to read with no internet.</p>
+</div></footer>
+</body>
+</html>

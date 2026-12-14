@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algorithms: step-by-step recipes · Wyrd</title>
+<meta name="description" content="An algorithm is a set of exact steps that leads to an answer, like a recipe. People wrote algorithms down long before computers, and the word comes from the name of al-Khwārizmī, a Persian scholar.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11181a" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../style.css">
+<script src="../wyrd.js" defer></script>
+</head>
+<body class="thread-page">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="weft" d="M2 5L12 9L22 5"/><path d="M2 5L7 19L12 9L17 19L22 5"/><circle cx="2" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle class="knot" cx="12" cy="9" r="2.2"/><circle cx="17" cy="19" r="2"/><circle cx="22" cy="5" r="2"/></svg><span>Wyrd</span></a>
+<nav aria-label="Wyrd"><a href="../index.html#threads">Threads</a><a href="../threads/index.html">The web</a><a href="../about.html">About</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Where you are"><a href="../index.html">Wyrd</a> <span aria-hidden="true">›</span> <a href="../index.html#f-numbers">Numbers and patterns</a></nav>
+<article class="thread">
+<header>
+<p class="meta"><span class="dot f-numbers" aria-hidden="true"></span>Computing <span aria-hidden="true">·</span> 3 min read</p>
+<h1>Algorithms: step-by-step recipes</h1>
+<p class="lede">An algorithm is a set of exact steps that leads to an answer, like a recipe. People wrote algorithms down long before computers, and the word comes from the name of al-Khwārizmī, a Persian scholar.</p>
+</header>
+<p>A recipe tells you what to do, one step at a time: what to add, in what order, and when it is done. A set of steps like this, exact enough to lead to an answer, is called an <strong>algorithm</strong>. But a recipe often leaves something to guess, such as how much salt is a pinch. An algorithm leaves nothing to guess.</p>
+<h2>Not only for computers</h2>
+<p>Computers follow algorithms all the time. Even a calculator uses them to do its sums. So it is easy to think that algorithms belong to machines. But people can follow algorithms too, with only a pencil and paper. <strong>Long division</strong>, which many children learn at school, is an algorithm.</p>
+<p>People wrote algorithms down thousands of years before there were computers. A Sumerian clay tablet from Shuruppak, in Mesopotamia, dated to about 2500 BCE, describes the oldest known algorithm for dividing. An Egyptian papyrus copied by the scribe Ahmes, from about 1550 BCE, also sets out steps for arithmetic.</p>
+<h2>Euclid’s algorithm</h2>
+<p>In his book the <em>Elements</em>, from about 300 BCE, the Greek mathematician Euclid described a way to find the biggest number that divides two numbers with nothing left over. Take the smaller number away from the bigger one. Then do the same with the smaller number and what is left, again and again, until the two numbers are the same. That number is the answer.</p>
+<p>For 12 and 8: 12 − 8 = 4, which leaves 8 and 4. Then 8 − 4 = 4, which leaves 4 and 4. So the answer is 4.</p>
+<p>Euclid probably did not invent this method: in the <em>Elements</em> he gathered work by earlier mathematicians. Centuries later, people in India and in China found it again on their own, for astronomy and for making accurate calendars. In the late 5th century CE, the Indian astronomer Aryabhata called it the “pulverizer”. It is still used today: to write fractions in their simplest form, and as one step in the calculations that keep messages secret when people buy and sell online.</p>
+<h2>A word from a name</h2>
+<p>Around 825 CE, al-Khwārizmī, a Persian scholar who worked at the House of Wisdom in Baghdad, wrote about calculating with the numerals from India, 1 to 9 and 0. His methods could be carried out on a dust board: a board spread with a thin layer of dust or sand, where figures were written with a pointed stick and rubbed out easily.</p>
+<p>In the 12th century, his writings were translated into Latin, and his name was written <em>Algoritmi</em>. Slowly, his name became the word for step-by-step ways of calculating. By 1596, it was written in English as algorithm.</p>
+<aside class="try" aria-labelledby="try-h">
+<h2 id="try-h">Try it</h2>
+<p>Guess first: what is the biggest number that divides both 35 and 21 with nothing left over? Check your guess by following Euclid’s steps with a pencil and paper, exactly as a computer would. Write down the two numbers. Take the smaller from the bigger, then write down the smaller number and what is left. Keep going until the two numbers are the same: that is the answer. Now try 21 and 13, then 13 and 8. How many subtractions does each pair take?</p>
+</aside>
+</article>
+<section class="follow" aria-labelledby="follow-h">
+<h2 id="follow-h">Follow a thread</h2>
+<ul class="leads">
+<li><a href="zero.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Zero: the number for nothing</span><span class="why">Al-Khwārizmī wrote about calculating with the numerals from India, zero among them, and his name became the word algorithm.</span></a></li>
+<li><a href="binary.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Binary: counting with only two digits</span><span class="why">In 1679, Leibniz set out steps for adding and multiplying with only two digits, 0 and 1.</span></a></li>
+<li><a href="fractions.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Fractions: sharing things fairly</span><span class="why">Euclid’s algorithm finds the number that turns a fraction such as 8/12 into its simplest form, 2/3.</span></a></li>
+<li><a href="internet.html"><span class="to"><span class="dot f-people" aria-hidden="true"></span>The internet: how a message crosses the world</span><span class="why">Euclid’s algorithm is one step in the calculations that keep messages secret when people buy and sell online.</span></a></li>
+</ul>
+<h3>Threads that lead here</h3>
+<ul class="leads">
+<li><a href="pi.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Pi: the number in every circle</span><span class="why">The first recorded algorithm for working out pi with proof was devised by Archimedes around 250 BCE: draw shapes inside and outside a circle, and keep doubling their sides.</span></a></li>
+<li><a href="sahara-trade.html"><span class="to"><span class="dot f-people" aria-hidden="true"></span>Gold and salt across the Sahara</span><span class="why">Al-Khwārizmī, whose name became the word algorithm, also wrote the first known mention of the kings of Ghana, in 830.</span></a></li>
+</ul>
+<details class="mini">
+<summary>Where this thread sits in the web</summary>
+<figure class="map">
+<svg class="web" viewBox="0 0 360 351" role="group" aria-labelledby="mini-t">
+<title id="mini-t">Algorithms and the threads nearest it</title>
+<defs><g id="mini-8"><circle class="hit" r="22"/><circle class="pin" r="8"/></g></defs>
+<g class="ties" aria-hidden="true"><path class="near" d="M180 175q17-72 0-144M180 175q57-24 97-72M180 175q-17 72 0 144M180 175q-57 24-97 72M180 175q-40-48-97-72"/><path class="way" d="M180 175q40 48 97 72"/></g>
+<g class="f-people">
+<a href="internet.html"><title>The internet: how a message crosses the world</title><use href="#mini-8" x="180" y="319"/><text x="180" y="341">Internet</text></a>
+<a href="sahara-trade.html"><title>Gold and salt across the Sahara</title><use href="#mini-8" x="83" y="103"/><text x="83" y="88.2">Sahara trade</text></a>
+</g>
+<g class="f-numbers">
+<a href="algorithms.html" class="mid here" aria-current="page"><title>Algorithms: step-by-step recipes</title><circle class="halo" cx="180" cy="175" r="13"/><use href="#mini-8" x="180" y="175"/><text x="180" y="197">Algorithms</text></a>
+<a href="zero.html"><title>Zero: the number for nothing</title><use href="#mini-8" x="180" y="31"/><text x="180" y="16.1">Zero</text></a>
+<a href="binary.html"><title>Binary: counting with only two digits</title><use href="#mini-8" x="277" y="103"/><text x="277" y="88.2">Binary</text></a>
+<a href="fractions.html"><title>Fractions: sharing things fairly</title><use href="#mini-8" x="277" y="247"/><text x="277" y="269">Fractions</text></a>
+<a href="pi.html"><title>Pi: the number in every circle</title><use href="#mini-8" x="83" y="247"/><text x="83" y="269">Pi</text></a>
+</g>
+</svg>
+</figure>
+<p class="way">The shortest way to Water starts at <a href="fractions.html">Fractions</a>.</p>
+<p class="more"><a href="index.html">See the whole web</a></p>
+</details>
+</section>
+<section class="deeper" aria-labelledby="deeper-h">
+<h2 id="deeper-h">Go deeper, free</h2>
+<ul>
+<li><span class="kind">Read</span> <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/">Abu Ja&#39;far Muhammad ibn Musa Al-Khwarizmi</a> <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+<li><span class="kind">Read</span> <a href="https://www.csfieldguide.org.nz/en/chapters/algorithms/">Algorithms</a> <span class="by">Computer Science Field Guide, University of Canterbury</span></li>
+</ul>
+</section>
+<section class="sources" aria-labelledby="sources-h">
+<h2 id="sources-h">Sources</h2>
+<p class="made">Written by AI (Claude Opus 5.5) on <time datetime="2026-12-08">8 December 2026</time>, and checked by AI against the sources below. No person has checked it yet.</p>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/Algorithm">Algorithm</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Euclidean_algorithm">Euclidean algorithm</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Al-Khwarizmi">Al-Khwarizmi</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Greatest_common_divisor">Greatest common divisor</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Long_division">Long division</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Rhind_Mathematical_Papyrus">Rhind Mathematical Papyrus</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Binary_number">Binary number</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://xlinux.nist.gov/dads/HTML/algorithm.html">algorithm</a>, <span class="by">Paul E. Black, Dictionary of Algorithms and Data Structures, NIST</span></li>
+<li><a href="https://www.csfieldguide.org.nz/en/chapters/algorithms/">Algorithms</a>, <span class="by">Computer Science Field Guide, University of Canterbury</span></li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/">Abu Ja&#39;far Muhammad ibn Musa Al-Khwarizmi</a>, <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Ahmes/">Ahmes</a>, <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/">Euclid of Alexandria</a>, <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+</ol>
+<p class="made">Text from Wikipedia and its sister sites is by their editors, under CC BY-SA 4.0.</p>
+<p class="fix">See a mistake? <a href="../about.html#mistakes">Tell us</a>.</p>
+<p class="credit">“Algorithms: step-by-step recipes”, Wyrd, CC BY-SA 4.0, <a href="https://evanmcdowell31.github.io/wyrd/threads/algorithms.html">https://evanmcdowell31.github.io/wyrd/threads/algorithms.html</a></p>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+<p><strong>Wyrd</strong> is a free school with no ads, no tracking and no account. <a href="../about.html#promises">Our promises</a></p>
+<p>Lessons: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Code: <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>. <a href="../about.html#mistakes">See a mistake?</a></p>
+<p><a href="../wyrd-offline.zip" download>Download all of Wyrd</a> as one file (about 660 KB) to read with no internet.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "Wyrd",
+  "short_name": "Wyrd",
+  "description": "A free school where every lesson leads to the others.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f1",
+  "theme_color": "#fbf8f1",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
