@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primes: the numbers that won&#39;t split into equal rows · Wyrd</title>
+<meta name="description" content="A prime is a whole number that won’t split into equal rows, such as 2, 3, 5, 7 and 11. Euclid proved over 2,000 years ago that they never run out.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11181a" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../style.css">
+<script src="../wyrd.js" defer></script>
+</head>
+<body class="thread-page">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="weft" d="M2 5L12 9L22 5"/><path d="M2 5L7 19L12 9L17 19L22 5"/><circle cx="2" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle class="knot" cx="12" cy="9" r="2.2"/><circle cx="17" cy="19" r="2"/><circle cx="22" cy="5" r="2"/></svg><span>Wyrd</span></a>
+<nav aria-label="Wyrd"><a href="../index.html#threads">Threads</a><a href="../threads/index.html">The web</a><a href="../about.html">About</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Where you are"><a href="../index.html">Wyrd</a> <span aria-hidden="true">›</span> <a href="../index.html#f-numbers">Numbers and patterns</a></nav>
+<article class="thread">
+<header>
+<p class="meta"><span class="dot f-numbers" aria-hidden="true"></span>Mathematics <span aria-hidden="true">·</span> 4 min read</p>
+<h1>Primes: the numbers that won&#39;t split into equal rows</h1>
+<p class="lede">A prime is a whole number that won’t split into equal rows, such as 2, 3, 5, 7 and 11. Euclid proved over 2,000 years ago that they never run out.</p>
+</header>
+<p>Twelve coins can be laid out in equal rows, 3 rows of 4 or 2 of 6. Thirteen cannot: unless all 13 go in one line, some are left over. A whole number above 1 that can’t be split into equal rows of more than one is a <strong>prime</strong>: 2, 3, 5, 7, 11, 13 and on.</p>
+<p>Other numbers are made by multiplying primes, as 12 is 2 × 2 × 3, and only one set of primes makes each: primes are the building blocks of numbers. That is why 1 is not a prime: if it were, 12 would also be 1 × 2 × 2 × 3, and the set would not be one.</p>
+<h2>Sieves and tests</h2>
+<p>One old way to find them is a <strong>sieve</strong>: cross out the multiples of 2 beyond 2, then of 3 beyond 3, and so on, and the numbers left are prime. A book of the early 100s CE credits it to Eratosthenes of Cyrene, in today’s Libya, a Greek scholar of the 200s BCE.</p>
+<p>Around 1000 CE, Ibn al-Haytham, born in Basra and working in Cairo, stated a test now called Wilson’s theorem. Multiply every whole number below a number and add 1. If the number is prime it divides the answer exactly, and if not it never does. For 5, 1 × 2 × 3 × 4 + 1 = 25, which 5 divides.</p>
+<h2>They never run out</h2>
+<p>It is easy to think that the primes must run out, since they grow rarer as numbers get larger. But in his Elements, around 300 BCE, Euclid proved that no list of primes holds them all. Multiply the primes on a list and add 1. Divided by any prime on the list, the answer leaves 1 over, so it is a new prime or made of primes not on the list. 2 × 3 × 5 + 1 = 31, a new prime; 2 × 3 × 5 × 7 × 11 × 13 + 1 = 30,031, which is 59 × 509.</p>
+<p>In 1852 Pafnuty Chebyshev proved that between any whole number above 1 and its double there is always a prime, and in 1919 Srinivasa Ramanujan, from Erode in Tamil Nadu, India, found a simpler proof. In a 1742 letter Christian Goldbach suggested that every even number above 2 is the sum of two primes, as 10 is 3 + 7. No one has proved it yet.</p>
+<h2>Primes at work</h2>
+<p>Multiplying two large primes is quick, but splitting their product back into them can take so long that a secret code can rest on it. RSA, described in 1977 and widely used to send data safely, works this way.</p>
+<p>Some cicadas of eastern North America come out only every 13 or 17 years. One idea is that a prime cycle seldom lines up with the shorter cycles of animals that eat them.</p>
+<p>Since October 2024, the largest known prime has been 136,279,841 twos multiplied together, minus 1, found by GIMPS, the Great Internet Mersenne Prime Search. It has 41,024,320 digits.</p>
+<aside class="try" aria-labelledby="try-h">
+<h2 id="try-h">Try it</h2>
+<p>Guess first: how many of the numbers from 1 to 50 are prime?</p>
+<p>Lay 12 coins, beans or pebbles in equal rows, in as many ways as you can find. Then try 13.</p>
+<p>Write 1 to 50 on paper, ten to a line. Cross out 1. Circle 2 and cross out every second number after it. Circle 3, the next number left, and cross out every third number after it. Go on until nothing more can be crossed out: the circled numbers are the primes. Count them. Then pick a number from 2 to 25 and look for a prime between it and its double.</p>
+<p>Buttons, bottle tops or bits of torn paper work in place of coins. The sieve fails if a multiple is missed, so count along each line with a finger.</p>
+<p>Which run of numbers one after another on your grid is the longest with no prime in it?</p>
+</aside>
+</article>
+<section class="follow" aria-labelledby="follow-h">
+<h2 id="follow-h">Follow a thread</h2>
+<ul class="leads">
+<li><a href="codes.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Codes: writing that hides and writing that carries</span><span class="why">The RSA cipher rests on how hard it is to split a big number back into its two primes.</span></a></li>
+<li><a href="big-numbers.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Big numbers: a million, a billion and beyond</span><span class="why">The largest known prime, found in 2024, has 41,024,320 digits.</span></a></li>
+<li><a href="insects.html"><span class="to"><span class="dot f-nature" aria-hidden="true"></span>Insects: most kinds of animal on Earth</span><span class="why">Some cicadas of eastern North America come out only every 13 or 17 years, two prime numbers.</span></a></li>
+<li><a href="counting.html"><span class="to"><span class="dot f-numbers" aria-hidden="true"></span>Counting: fingers, tallies and knots</span><span class="why">Some read one column of marks on the Ishango bone as the primes between 10 and 20.</span></a></li>
+<li><a href="libraries.html"><span class="to"><span class="dot f-people" aria-hidden="true"></span>Libraries: keeping books for everyone</span><span class="why">Eratosthenes, credited with the sieve for finding primes, became chief librarian at Alexandria.</span></a></li>
+</ul>
+<details class="mini">
+<summary>Where this thread sits in the web</summary>
+<figure class="map">
+<svg class="web" viewBox="0 0 360 280" role="group" aria-labelledby="mini-t">
+<title id="mini-t">Primes and the threads nearest it</title>
+<defs><g id="mini-8"><circle class="hit" r="22"/><circle class="pin" r="8"/></g></defs>
+<g class="ties" aria-hidden="true"><path class="near" d="M180 151q58-6 107-37M180 151q21 56 66 97M180 151q-45 41-66 97M180 151q-49-31-107-37"/><path class="way" d="M180 151q14-60 0-120"/></g>
+<g class="f-nature">
+<a href="insects.html"><title>Insects: most kinds of animal on Earth</title><use href="#mini-8" x="246" y="248"/><text x="246" y="270">Insects</text></a>
+</g>
+<g class="f-people">
+<a href="libraries.html"><title>Libraries: keeping books for everyone</title><use href="#mini-8" x="73" y="114"/><text x="73" y="99.2">Libraries</text></a>
+</g>
+<g class="f-numbers">
+<a href="primes.html" class="mid here" aria-current="page"><title>Primes: the numbers that won&#39;t split into equal rows</title><circle class="halo" cx="180" cy="151" r="13"/><use href="#mini-8" x="180" y="151"/><text x="180" y="173">Primes</text></a>
+<a href="codes.html"><title>Codes: writing that hides and writing that carries</title><use href="#mini-8" x="180" y="31"/><text x="180" y="16.1">Codes</text></a>
+<a href="big-numbers.html"><title>Big numbers: a million, a billion and beyond</title><use href="#mini-8" x="287" y="114"/><text x="287" y="99.2">Big numbers</text></a>
+<a href="counting.html"><title>Counting: fingers, tallies and knots</title><use href="#mini-8" x="114" y="248"/><text x="114" y="270">Counting</text></a>
+</g>
+</svg>
+</figure>
+<p class="way">The shortest way to Water starts at <a href="codes.html">Codes</a>.</p>
+<p class="more"><a href="index.html">See the whole web</a></p>
+</details>
+</section>
+<section class="deeper" aria-labelledby="deeper-h">
+<h2 id="deeper-h">Go deeper, free</h2>
+<ul>
+<li><span class="kind">Read</span> <a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/">Prime numbers</a> <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+</ul>
+</section>
+<section class="sources" aria-labelledby="sources-h">
+<h2 id="sources-h">Sources</h2>
+<p class="made">Written by AI (Claude Opus 5.5) on <time datetime="2026-12-14">14 December 2026</time>, and checked by AI against the sources below. No person has checked it yet.</p>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/Prime_number">Prime number</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/">Prime numbers</a>, <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+<li><a href="https://en.wiktionary.org/wiki/prime_number">prime number</a>, <span class="by">Wiktionary</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Euclid%27s_theorem">Euclid&#39;s theorem</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://oeis.org/A000040">A000040: The prime numbers</a>, <span class="by">The On-Line Encyclopedia of Integer Sequences</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes">Sieve of Eratosthenes</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Eratosthenes">Eratosthenes</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/">Eratosthenes</a>, <span class="by">J J O&#39;Connor and E F Robertson, MacTutor History of Mathematics</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Wilson%27s_theorem">Wilson&#39;s theorem</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Ibn_al-Haytham">Ibn al-Haytham</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Prime_number_theorem">Prime number theorem</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Bertrand%27s_postulate">Bertrand&#39;s postulate</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Srinivasa_Ramanujan">Srinivasa Ramanujan</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/RSA_cryptosystem">RSA cryptosystem</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Periodical_cicadas">Periodical cicadas</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Largest_known_prime_number">Largest known prime number</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Ishango_bone">Ishango bone</a>, <span class="by">Wikipedia</span></li>
+<li><a href="https://www.mersenne.org/">Great Internet Mersenne Prime Search</a>, <span class="by">GIMPS</span></li>
+</ol>
+<p class="made">Text from Wikipedia and its sister sites is by their editors, under CC BY-SA 4.0.</p>
+<p class="fix">See a mistake? <a href="../about.html#mistakes">Tell us</a>.</p>
+<p class="credit">“Primes: the numbers that won&#39;t split into equal rows”, Wyrd, CC BY-SA 4.0, <a href="https://evanmcdowell31.github.io/wyrd/threads/primes.html">https://evanmcdowell31.github.io/wyrd/threads/primes.html</a></p>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+<p><strong>Wyrd</strong> is a free school with no ads, no tracking and no account. <a href="../about.html#promises">Our promises</a></p>
+<p>Lessons: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Code: <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>. <a href="../about.html#mistakes">See a mistake?</a></p>
+<p><a href="../wyrd-offline.zip" download>Download all of Wyrd</a> as one file (about 1530 KB) to read with no internet.</p>
+</div></footer>
+</body>
+</html>
